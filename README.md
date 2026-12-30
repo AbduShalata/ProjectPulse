@@ -44,11 +44,11 @@ Designed to run locally in under two minutes with **zero external database setup
 
 | Executive Overview (Admin View) | Projects & Milestone Drawer |
 | --- | --- |
-| `![Executive Overview](doc/screenshots/overview.png)` | `![Projects Drawer](doc/screenshots/projects-drawer.png)` |
+| ![Executive Overview](doc/screenshots/overview.png) | ![Projects Drawer](doc/screenshots/projects-drawer.png) |
 
 | Invoices & Printable Statement | Client Portal View |
 | --- | --- |
-| `![Invoices Screen](doc/screenshots/invoices.png)` | `![Client View](doc/screenshots/client-view.png)` |
+| ![Invoices Screen](doc/screenshots/invoices.png) | ![Client View](doc/screenshots/client-view.png) |
 
 ---
 
