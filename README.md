@@ -42,8 +42,6 @@ Designed to run locally in under two minutes with **zero external database setup
 
 ## Screenshots
 
-> Add screenshots of your local run here before publishing to your portfolio:
-
 | Executive Overview (Admin View) | Projects & Milestone Drawer |
 | --- | --- |
 | `![Executive Overview](docs/screenshots/overview.png)` | `![Projects Drawer](docs/screenshots/projects-drawer.png)` |
